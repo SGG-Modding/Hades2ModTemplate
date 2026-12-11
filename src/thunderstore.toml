@@ -11,11 +11,11 @@ websiteUrl = "https://github.com/AuthorName/ModName"
 containsNsfwContent = false
 
 [package.dependencies]
-Hell2Modding-Hell2Modding = "1.0.112"
-LuaENVY-ENVY = "1.2.0"
+Hell2Modding-Hell2Modding = "1.0.125"
+LuaENVY-ENVY = "1.2.1"
 SGG_Modding-Chalk = "2.1.2"
 SGG_Modding-ReLoad = "1.0.3"
-SGG_Modding-SJSON = "1.0.2"
+SGG_Modding-SJSON = "1.0.3"
 SGG_Modding-ModUtil = "4.0.1"
 
 # # Uncomment the section to add any soft dependecies.
