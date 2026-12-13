@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.11.2] - 2026-12-13
+
 - Added an [AGENTS.md](./src/AGENTS.md) file with guidelines for coding agents/LLMs that aid in mod development.
 
 ## [0.11.1] - 2026-09-28
@@ -131,7 +133,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First version of the template!
 
-[unreleased]: https://github.com/SGG-Modding/Hades2ModTemplate/compare/0.11.1...HEAD
+[unreleased]: https://github.com/SGG-Modding/Hades2ModTemplate/compare/0.11.2...HEAD
+[0.11.2]: https://github.com/SGG-Modding/Hades2ModTemplate/compare/0.11.1...0.11.2
 [0.11.1]: https://github.com/SGG-Modding/Hades2ModTemplate/compare/0.11.0...0.11.1
 [0.11.0]: https://github.com/SGG-Modding/Hades2ModTemplate/compare/0.10.0...0.11.0
 [0.10.0]: https://github.com/SGG-Modding/Hades2ModTemplate/compare/0.9.1...0.10.0
