@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Added an [AGENTS.md](./src/AGENTS.md) file with guidelines for coding agents/LLMs that aid in mod development.
+
 ## [0.11.1] - 2026-09-28
 
 ### Changed

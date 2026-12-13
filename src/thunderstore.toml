@@ -7,9 +7,12 @@ namespace = "AuthorName"
 name = "ModName"
 versionNumber = "0.0.1"
 description = "Allows to do some super duper thing."
+# You must include a source code repository link. Your mod may be taken down if you do not and there are security concerns or issues with it.
 websiteUrl = "https://github.com/AuthorName/ModName"
+# If your mod containts content that is not safe for work (such as nudity), you must set `containsNsfwContent` to true.
 containsNsfwContent = false
 
+# Add any other mods that your mod depends on here. Versions are minimum requirements, r2modman will always install the latest version by default.
 [package.dependencies]
 Hell2Modding-Hell2Modding = "1.0.125"
 LuaENVY-ENVY = "1.2.1"
@@ -45,10 +48,12 @@ target = "./plugins"
 # source = "./data"
 # target = "./plugins_data"
 
+# Do not change these lines
 [publish]
 repository = "https://thunderstore.io"
-communities = [ "hades-ii", ]
+communities = [ "hades-ii" ]
 
 # Does this mod contain a significant amount of code, or assets created by Generative AI? Then please add the "ai-generated" tag to disclose this fact to the category list below
+# You can find a list of all valid categories here: https://thunderstore.io/api/experimental/community/hades-ii/category/
 [publish.categories]
 hades-ii = [ "mods", ]
