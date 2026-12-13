@@ -2,7 +2,7 @@
 
 This mod template can be used as basis for creating your own Hades II mods and publishing them on [Thunderstore](https://thunderstore.io/).
 
-Many mod-making guides and other knowledge can be found on the [Hades II Mod Wiki](https://sgg-modding.github.io/Hades2ModWiki/).
+Start by reading the [Hades II Mod Wiki](https://sgg-modding.github.io/Hades2ModWiki/) which contains setup and mod-making guides.
 
 ## Prerequisites
 
@@ -28,6 +28,7 @@ Many mod-making guides and other knowledge can be found on the [Hades II Mod Wik
     - `websiteUrl`: your GitHub repository (or website, or Discord server, if you prefer).
     - `[package.dependencies]`: your mod dependencies. Use the `AuthorName-ModName = "X.Y.Z"` format, with `X.Y.Z` being the version you depend on.
     - `[publish.categories]`: the categories you want your mod to appear under. [See the API](https://thunderstore.io/api/experimental/community/hades-ii/category/) for list of available categories. You **must** add the "ai-generated" tag if your mod contains significant amounts of code or assets created by Generative AI.
+  - If you are using a coding agent/LLM to help you develop your mod, have it follow the [AGENTS.md](./AGENTS.md) guidelines. Don't include this file in your published mod package.
 - Push everything to your GitHub repository.
 - From Thunderstore:
   - Go to [**Teams settings**](https://thunderstore.io/settings/teams/) and select your team.
